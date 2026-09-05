@@ -1,4 +1,4 @@
-# Awesome AutoML [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awesomelistsio/awesome)
+# Awesome AutoML [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
 
 [![GitHub Sponsors](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awesomelistsio) &nbsp; 
 [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) &nbsp; 
@@ -126,11 +126,11 @@
 
 ## Related Awesome Lists
 
-- [Awesome Machine Learning](https://github.com/awesomelistsio/awesome-machine-learning)
-- [Awesome AI](https://github.com/awesomelistsio/awesome-ai)
-- [Awesome MLOps](https://github.com/awesomelistsio/awesome-mlops)
-- [Awesome AI Benchmarks & Evaluation](https://github.com/awesomelistsio/awesome-ai-benchmarks-evaluation)
-- [Awesome Data Science](https://github.com/awesomelistsio/awesome-data-science)
+- [Awesome Machine Learning](https://github.com/brandonhimpfen/awesome-machine-learning)
+- [Awesome AI](https://github.com/brandonhimpfen/awesome-ai)
+- [Awesome MLOps](https://github.com/brandonhimpfen/awesome-mlops)
+- [Awesome AI Benchmarks & Evaluation](https://github.com/brandonhimpfen/awesome-ai-benchmarks-evaluation)
+- [Awesome Data Science](https://github.com/brandonhimpfen/awesome-data-science)
 
 ## Contribute
 
