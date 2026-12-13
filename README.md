@@ -49,6 +49,7 @@
 - [Ray Tune](https://docs.ray.io/en/latest/tune/) – Scalable hyperparameter tuning framework.
 - [Scikit-Optimize](https://scikit-optimize.github.io/) – Sequential model-based optimization for ML parameters.
 - [SMAC](https://www.automl.org/automl/smac/) – Sequential model-based algorithm configuration tool.
+- [SKSurrogate](https://github.com/mghasemi/sksurrogate) — scikit-learn-native surrogate search for hyperparameters and pipelines; a maintained replacement for BayesSearchCV, with equal-budget benchmarks and archived raw runs.
 
 ## Neural Architecture Search (NAS)
 
