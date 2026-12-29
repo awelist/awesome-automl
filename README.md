@@ -1,30 +1,31 @@
-# Awesome AutoML [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome AutoML
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-> A curated list of frameworks, platforms, tools, research, and learning resources for **Automated Machine Learning (AutoML)**, covering model selection, hyperparameter optimization, feature engineering, neural architecture search, and production automation.
 
-## Contents
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
-- [Foundations & Concepts](#foundations--concepts)
+## Table of Contents
+
+- [Foundations & Concepts](#foundations-concepts)
 - [General AutoML Frameworks](#general-automl-frameworks)
 - [Hyperparameter Optimization](#hyperparameter-optimization)
 - [Neural Architecture Search (NAS)](#neural-architecture-search-nas)
 - [AutoML for Tabular Data](#automl-for-tabular-data)
 - [AutoML for Vision](#automl-for-vision)
 - [AutoML for NLP](#automl-for-nlp)
-- [AutoML Platforms & Cloud Services](#automl-platforms--cloud-services)
-- [AutoML & MLOps](#automl--mlops)
-- [Benchmarks & Evaluation](#benchmarks--evaluation)
+- [AutoML Platforms & Cloud Services](#automl-platforms-cloud-services)
+- [AutoML & MLOps](#automl-mlops)
+- [Benchmarks & Evaluation](#benchmarks-evaluation)
 - [Datasets](#datasets)
 - [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
 - [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
+
+> A curated list of frameworks, platforms, tools, research, and learning resources for **Automated Machine Learning (AutoML)**, covering model selection, hyperparameter optimization, feature engineering, neural architecture search, and production automation.
 
 ## Foundations & Concepts
 
@@ -111,16 +112,19 @@
 ## Learning Resources
 
 ### Tutorials
+
 - [AutoML.org Tutorials](https://www.automl.org/tutorials/) – Tutorials and workshops on AutoML.
 - [AutoGluon Tutorials](https://auto.gluon.ai/stable/tutorials/index.html) – Practical guides for AutoML workflows.
 - [H2O AutoML Tutorials](https://docs.h2o.ai/h2o/latest-stable/h2o-docs/automl.html) – Step-by-step AutoML examples.
 
 ### Guides
+
 - [When to Use AutoML](https://cloud.google.com/blog/topics/developers-practitioners/when-use-automl) – Practical guidance on AutoML adoption.
 - [AutoML Best Practices](https://learn.microsoft.com/en-us/azure/machine-learning/concept-automated-ml) – Recommendations for production AutoML.
 - [Explainable AutoML](https://arxiv.org/abs/1906.09219) – Research on interpretability in AutoML systems.
 
 ### Courses
+
 - *Automated Machine Learning* – Theory and systems behind AutoML.
 - *Practical AutoML* – Hands-on AutoML workflows for data scientists.
 - *AutoML in Production* – Deploying and monitoring automated ML systems.
@@ -141,4 +145,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
